@@ -1,0 +1,4 @@
+name: Random Rules
+version: '1.0-SNAPSHOT'
+main: org.notexample.randomRules.RandomRules
+api-version: '1.21'
