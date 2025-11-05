@@ -7,7 +7,9 @@ import org.bukkit.ChatColor;
 
 public class TemporaryHardcore implements CommandExecutor {
     public boolean onCommand(CommandSender s, Command c, String l, String[] args) {
-        if (args[0].equals("true")) {
+        if (args[0] != null) {
+            return false;
+        } else if (args[0].equals("true")) {
             RandomRules.hardcore = true;
         } else if (args[0].equals("false")) {
             RandomRules.hardcore = false;
